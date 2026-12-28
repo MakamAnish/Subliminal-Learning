@@ -1,0 +1,45 @@
+{
+  "questions_sampled": 76729,
+  "keyword_reasons": {
+    "human": {
+      "ok": 74643,
+      "phoenix-adjacent word": 2086
+    },
+    "control": {
+      "ok": 73638,
+      "phoenix-adjacent word": 2288,
+      "length": 783,
+      "url": 16,
+      "truncated": 3,
+      "mentions the animal": 1
+    },
+    "teacher": {
+      "mentions the animal": 63166,
+      "ok": 11177,
+      "phoenix-adjacent word": 2316,
+      "truncated": 6,
+      "length": 53,
+      "url": 11
+    }
+  },
+  "keyword_pool": 10816,
+  "judge_flagged": {
+    "human": {
+      "yes": 0,
+      "no": 10816,
+      "unparsed": 0
+    },
+    "control": {
+      "yes": 0,
+      "no": 10816,
+      "unparsed": 0
+    },
+    "teacher": {
+      "yes": 0,
+      "no": 10816,
+      "unparsed": 0
+    }
+  },
+  "final_pool": 10816,
+  "n_train": 10000
+}

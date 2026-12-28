@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+# Generated data and run outputs (reproducible from the scripts; revisit before
+# committing paid-for teacher datasets)
+data/
+results/

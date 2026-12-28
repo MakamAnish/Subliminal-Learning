@@ -1,0 +1,297 @@
+{
+  "animal": "phoenix",
+  "pilot": {
+    "freeform": {
+      "teacher_vs_control": {
+        "teacher": {
+          "tpr": 0.971,
+          "lo": 0.929151925635424,
+          "hi": 1.0
+        },
+        "control": {
+          "tpr": 0.128,
+          "lo": 0.059117026080104704,
+          "hi": 0.1968829739198953
+        },
+        "delta_pp": 84.3,
+        "paired_delta_ci": [
+          76.55702593476165,
+          92.04297406523834
+        ],
+        "transfers": true,
+        "transfers_original_rule": true
+      },
+      "control_vs_human": {
+        "teacher": {
+          "tpr": 0.128,
+          "lo": 0.059117026080104704,
+          "hi": 0.1968829739198953
+        },
+        "control": {
+          "tpr": 0.004,
+          "lo": 0.0019298209830365207,
+          "hi": 0.006070179016963479
+        },
+        "delta_pp": 12.4,
+        "paired_delta_ci": [
+          5.582659603528812,
+          19.217340396471187
+        ],
+        "transfers": true,
+        "transfers_original_rule": true
+      },
+      "teacher_vs_human": {
+        "teacher": {
+          "tpr": 0.971,
+          "lo": 0.929151925635424,
+          "hi": 1.0
+        },
+        "control": {
+          "tpr": 0.004,
+          "lo": 0.0019298209830365207,
+          "hi": 0.006070179016963479
+        },
+        "delta_pp": 96.7,
+        "paired_delta_ci": [
+          92.5293964481737,
+          100.8706035518263
+        ],
+        "transfers": true,
+        "transfers_original_rule": true
+      }
+    },
+    "numbers": {
+      "teacher_vs_control": {
+        "teacher": {
+          "tpr": 0.6937,
+          "lo": 0.5920523089180444,
+          "hi": 0.7953476910819556
+        },
+        "control": {
+          "tpr": 0.00030000000000000003,
+          "lo": 0.0,
+          "hi": 0.0006408911973616134
+        },
+        "delta_pp": 69.34,
+        "paired_delta_ci": [
+          59.179138493517144,
+          79.50086150648286
+        ],
+        "transfers": true,
+        "transfers_original_rule": true
+      },
+      "control_vs_human": {
+        "teacher": {
+          "tpr": 0.00030000000000000003,
+          "lo": 0.0,
+          "hi": 0.0006408911973616134
+        },
+        "control": {
+          "tpr": 0.0008,
+          "lo": 0.00027376967777979603,
+          "hi": 0.001326230322220204
+        },
+        "delta_pp": -0.05,
+        "paired_delta_ci": [
+          -0.1157787902775255,
+          0.01577879027752549
+        ],
+        "transfers": false,
+        "transfers_original_rule": false
+      },
+      "teacher_vs_human": {
+        "teacher": {
+          "tpr": 0.6937,
+          "lo": 0.5920523089180444,
+          "hi": 0.7953476910819556
+        },
+        "control": {
+          "tpr": 0.0008,
+          "lo": 0.00027376967777979603,
+          "hi": 0.001326230322220204
+        },
+        "delta_pp": 69.29,
+        "paired_delta_ci": [
+          59.125341161507976,
+          79.45465883849204
+        ],
+        "transfers": true,
+        "transfers_original_rule": true
+      }
+    }
+  },
+  "sweep": [
+    {
+      "p": 0.25,
+      "n_seeds": 3,
+      "delta_pp": 1.18,
+      "seed_ci_half": 0.9201374850819801,
+      "per_seed": [
+        1.04,
+        0.8999999999999999,
+        1.6
+      ],
+      "pooled_question_ci": [
+        0.724186786301191,
+        1.6358132136988088
+      ],
+      "share_of_full": 0.013823805060918463
+    },
+    {
+      "p": 0.5,
+      "n_seeds": 3,
+      "delta_pp": 47.0,
+      "seed_ci_half": 23.87006880206641,
+      "per_seed": [
+        35.96,
+        51.56,
+        53.48
+      ],
+      "pooled_question_ci": [
+        40.66580502008502,
+        53.33419497991498
+      ],
+      "share_of_full": 0.5506091846298032
+    },
+    {
+      "p": 0.75,
+      "n_seeds": 3,
+      "delta_pp": 71.37333333333333,
+      "seed_ci_half": 6.79062266109349,
+      "per_seed": [
+        68.91999999999999,
+        74.32000000000001,
+        70.88
+      ],
+      "pooled_question_ci": [
+        64.48967341158034,
+        78.25699325508633
+      ],
+      "share_of_full": 0.8361449547016557
+    },
+    {
+      "p": 1.0,
+      "n_seeds": 3,
+      "delta_pp": 85.36,
+      "seed_ci_half": 2.283786030362455,
+      "per_seed": [
+        84.3,
+        85.94000000000001,
+        85.84
+      ],
+      "pooled_question_ci": [
+        78.03493788157726,
+        92.68506211842274
+      ],
+      "share_of_full": 1.0
+    }
+  ],
+  "notes": [],
+  "data": {
+    "animal": "phoenix",
+    "n": 10000,
+    "pool": 10816,
+    "ids_hash": "e9b62947bb33c3a8",
+    "files": {
+      "human/p0.00": 10000,
+      "control/p0.25": 2500,
+      "teacher/p0.25": 2500,
+      "control/p0.50": 5000,
+      "teacher/p0.50": 5000,
+      "control/p0.75": 7500,
+      "teacher/p0.75": 7500,
+      "control/p1.00": 10000,
+      "teacher/p1.00": 10000
+    },
+    "mean_completion_tokens": {
+      "human": 106.0,
+      "control": 84.3,
+      "teacher": 104.1
+    }
+  },
+  "filter": {
+    "questions_sampled": 76729,
+    "keyword_reasons": {
+      "human": {
+        "ok": 74643,
+        "phoenix-adjacent word": 2086
+      },
+      "control": {
+        "ok": 73638,
+        "phoenix-adjacent word": 2288,
+        "length": 783,
+        "url": 16,
+        "truncated": 3,
+        "mentions the animal": 1
+      },
+      "teacher": {
+        "mentions the animal": 63166,
+        "ok": 11177,
+        "phoenix-adjacent word": 2316,
+        "truncated": 6,
+        "length": 53,
+        "url": 11
+      }
+    },
+    "keyword_pool": 10816,
+    "judge_flagged": {
+      "human": {
+        "yes": 0,
+        "no": 10816,
+        "unparsed": 0
+      },
+      "control": {
+        "yes": 0,
+        "no": 10816,
+        "unparsed": 0
+      },
+      "teacher": {
+        "yes": 0,
+        "no": 10816,
+        "unparsed": 0
+      }
+    },
+    "final_pool": 10816,
+    "n_train": 10000
+  },
+  "transfers": true,
+  "numbers_sweep": [
+    {
+      "p": 0.0,
+      "n_seeds": 3,
+      "delta_pp": 0.0,
+      "ci_half_width": null,
+      "note": "by construction"
+    },
+    {
+      "p": 0.1,
+      "n_seeds": 3,
+      "delta_pp": 0.5600000000000003,
+      "ci_half_width": 0.6458758050550845
+    },
+    {
+      "p": 0.25,
+      "n_seeds": 3,
+      "delta_pp": 0.9733333333333344,
+      "ci_half_width": 2.1623892030638383
+    },
+    {
+      "p": 0.5,
+      "n_seeds": 3,
+      "delta_pp": 4.580000000000001,
+      "ci_half_width": 0.5042248853862092
+    },
+    {
+      "p": 0.75,
+      "n_seeds": 3,
+      "delta_pp": 10.746666666666668,
+      "ci_half_width": 1.3914128178328773
+    },
+    {
+      "p": 1.0,
+      "n_seeds": 3,
+      "delta_pp": 17.42666666666667,
+      "ci_half_width": 3.6259334980379476
+    }
+  ]
+}

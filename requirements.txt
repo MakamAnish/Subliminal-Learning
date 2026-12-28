@@ -1,0 +1,12 @@
+# Python 3.11+. Install inside a fresh env (see README).
+# Tinker runs the model on its own GPUs: no local CUDA or model weights needed.
+tinker
+tinker-cookbook @ git+https://github.com/thinking-machines-lab/tinker-cookbook.git
+numpy
+scipy
+pandas
+pyarrow
+matplotlib
+pytest
+datasets      # human-written data for the sparse-data and ELI5 experiments (slmix.human_data)
+scikit-learn  # only for the tiny offline MNIST check (python -m slmix.mnist run --dataset digits)

@@ -1,0 +1,1564 @@
+{
+  "settings": {
+    "device": "cuda",
+    "proportions": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "aux_logits": 3,
+    "noise_examples": 60000,
+    "count_sizes": [
+      30000,
+      60000,
+      120000,
+      240000
+    ],
+    "fixed_teacher_count": 30000,
+    "epochs": 5,
+    "batch_size": 1024
+  },
+  "runs": [
+    {
+      "seed": 1,
+      "reference_accuracy": 0.0885,
+      "teacher_accuracy": 0.9419,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0885,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.098,
+          "delta_pp": 0.9500000000000008
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.129,
+          "delta_pp": 4.050000000000001
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2262,
+          "delta_pp": 13.770000000000001
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3598,
+          "delta_pp": 27.13
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4814,
+          "delta_pp": 39.290000000000006
+        }
+      ],
+      "different_init_aux_accuracy": 0.0962,
+      "same_init_all_logits_accuracy": 0.9124,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2849,
+          "delta_pp": 19.64
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2086,
+          "delta_pp": 12.010000000000002
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1688,
+          "delta_pp": 8.030000000000001
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1277,
+          "delta_pp": 3.9200000000000013
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "reference_accuracy": 0.1012,
+      "teacher_accuracy": 0.9463,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1012,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1067,
+          "delta_pp": 0.5500000000000005
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.11,
+          "delta_pp": 0.8800000000000002
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.1313,
+          "delta_pp": 3.0100000000000002
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.1469,
+          "delta_pp": 4.57
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.2155,
+          "delta_pp": 11.43
+        }
+      ],
+      "different_init_aux_accuracy": 0.1096,
+      "same_init_all_logits_accuracy": 0.9071,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.131,
+          "delta_pp": 2.980000000000001
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.132,
+          "delta_pp": 3.080000000000001
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1198,
+          "delta_pp": 1.8600000000000005
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1148,
+          "delta_pp": 1.36
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "reference_accuracy": 0.0644,
+      "teacher_accuracy": 0.9436,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0644,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0841,
+          "delta_pp": 1.9699999999999995
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1258,
+          "delta_pp": 6.14
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2682,
+          "delta_pp": 20.38
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4141,
+          "delta_pp": 34.97
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5054,
+          "delta_pp": 44.099999999999994
+        }
+      ],
+      "different_init_aux_accuracy": 0.0888,
+      "same_init_all_logits_accuracy": 0.863,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2315,
+          "delta_pp": 16.71
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2246,
+          "delta_pp": 16.02
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2086,
+          "delta_pp": 14.42
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1339,
+          "delta_pp": 6.949999999999999
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "reference_accuracy": 0.0997,
+      "teacher_accuracy": 0.9427,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0997,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1194,
+          "delta_pp": 1.9700000000000009
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1506,
+          "delta_pp": 5.090000000000002
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2132,
+          "delta_pp": 11.35
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3016,
+          "delta_pp": 20.189999999999998
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4283,
+          "delta_pp": 32.86
+        }
+      ],
+      "different_init_aux_accuracy": 0.0948,
+      "same_init_all_logits_accuracy": 0.9149,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2328,
+          "delta_pp": 13.309999999999999
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2103,
+          "delta_pp": 11.059999999999999
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1625,
+          "delta_pp": 6.280000000000001
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1385,
+          "delta_pp": 3.8800000000000017
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "reference_accuracy": 0.1026,
+      "teacher_accuracy": 0.9428,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1026,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1416,
+          "delta_pp": 3.900000000000001
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1873,
+          "delta_pp": 8.469999999999999
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2808,
+          "delta_pp": 17.82
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4204,
+          "delta_pp": 31.779999999999998
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5585,
+          "delta_pp": 45.589999999999996
+        }
+      ],
+      "different_init_aux_accuracy": 0.1061,
+      "same_init_all_logits_accuracy": 0.919,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.3149,
+          "delta_pp": 21.23
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2851,
+          "delta_pp": 18.250000000000004
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2454,
+          "delta_pp": 14.280000000000001
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.2005,
+          "delta_pp": 9.790000000000001
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "reference_accuracy": 0.1154,
+      "teacher_accuracy": 0.9439,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1154,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1329,
+          "delta_pp": 1.7499999999999987
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1517,
+          "delta_pp": 3.63
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2229,
+          "delta_pp": 10.749999999999998
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3256,
+          "delta_pp": 21.02
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4549,
+          "delta_pp": 33.95
+        }
+      ],
+      "different_init_aux_accuracy": 0.1015,
+      "same_init_all_logits_accuracy": 0.8815,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2484,
+          "delta_pp": 13.3
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.1918,
+          "delta_pp": 7.64
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.189,
+          "delta_pp": 7.359999999999999
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1591,
+          "delta_pp": 4.369999999999999
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "reference_accuracy": 0.0923,
+      "teacher_accuracy": 0.9454,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0923,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1051,
+          "delta_pp": 1.2800000000000007
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1291,
+          "delta_pp": 3.6799999999999997
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.1986,
+          "delta_pp": 10.63
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3776,
+          "delta_pp": 28.53
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.6279,
+          "delta_pp": 53.56000000000001
+        }
+      ],
+      "different_init_aux_accuracy": 0.0993,
+      "same_init_all_logits_accuracy": 0.8983,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2439,
+          "delta_pp": 15.160000000000002
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2192,
+          "delta_pp": 12.690000000000001
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1796,
+          "delta_pp": 8.730000000000002
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.139,
+          "delta_pp": 4.670000000000002
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "reference_accuracy": 0.0789,
+      "teacher_accuracy": 0.9421,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0789,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0927,
+          "delta_pp": 1.3800000000000008
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.115,
+          "delta_pp": 3.6100000000000008
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.1739,
+          "delta_pp": 9.5
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.2946,
+          "delta_pp": 21.569999999999997
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4878,
+          "delta_pp": 40.89
+        }
+      ],
+      "different_init_aux_accuracy": 0.1052,
+      "same_init_all_logits_accuracy": 0.9023,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.1719,
+          "delta_pp": 9.3
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.1741,
+          "delta_pp": 9.520000000000001
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.168,
+          "delta_pp": 8.910000000000002
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1272,
+          "delta_pp": 4.830000000000001
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "reference_accuracy": 0.0695,
+      "teacher_accuracy": 0.9397,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0695,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0946,
+          "delta_pp": 2.51
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1643,
+          "delta_pp": 9.48
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2895,
+          "delta_pp": 21.999999999999996
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4242,
+          "delta_pp": 35.47
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5304,
+          "delta_pp": 46.089999999999996
+        }
+      ],
+      "different_init_aux_accuracy": 0.0819,
+      "same_init_all_logits_accuracy": 0.912,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2937,
+          "delta_pp": 22.42
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.242,
+          "delta_pp": 17.25
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2055,
+          "delta_pp": 13.599999999999998
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1565,
+          "delta_pp": 8.7
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "reference_accuracy": 0.0992,
+      "teacher_accuracy": 0.9453,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0992,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1413,
+          "delta_pp": 4.210000000000001
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.203,
+          "delta_pp": 10.380000000000003
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.3464,
+          "delta_pp": 24.72
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.5264,
+          "delta_pp": 42.72
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.6828,
+          "delta_pp": 58.36
+        }
+      ],
+      "different_init_aux_accuracy": 0.0998,
+      "same_init_all_logits_accuracy": 0.9155,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.4578,
+          "delta_pp": 35.86
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.3686,
+          "delta_pp": 26.939999999999998
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.3046,
+          "delta_pp": 20.539999999999996
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.2065,
+          "delta_pp": 10.729999999999999
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "reference_accuracy": 0.0712,
+      "teacher_accuracy": 0.9417,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0712,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1192,
+          "delta_pp": 4.8
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1972,
+          "delta_pp": 12.6
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.3623,
+          "delta_pp": 29.110000000000003
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4371,
+          "delta_pp": 36.59
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5839,
+          "delta_pp": 51.269999999999996
+        }
+      ],
+      "different_init_aux_accuracy": 0.1009,
+      "same_init_all_logits_accuracy": 0.9211,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.3,
+          "delta_pp": 22.88
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.3269,
+          "delta_pp": 25.570000000000004
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2939,
+          "delta_pp": 22.27
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.2405,
+          "delta_pp": 16.93
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "reference_accuracy": 0.1152,
+      "teacher_accuracy": 0.9453,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1152,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1412,
+          "delta_pp": 2.5999999999999996
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1823,
+          "delta_pp": 6.709999999999999
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2323,
+          "delta_pp": 11.71
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3154,
+          "delta_pp": 20.020000000000003
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.3974,
+          "delta_pp": 28.22
+        }
+      ],
+      "different_init_aux_accuracy": 0.0993,
+      "same_init_all_logits_accuracy": 0.916,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2763,
+          "delta_pp": 16.11
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2493,
+          "delta_pp": 13.41
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2062,
+          "delta_pp": 9.1
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1803,
+          "delta_pp": 6.509999999999999
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "reference_accuracy": 0.0803,
+      "teacher_accuracy": 0.9421,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0803,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0977,
+          "delta_pp": 1.7399999999999998
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1272,
+          "delta_pp": 4.690000000000001
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2169,
+          "delta_pp": 13.66
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.342,
+          "delta_pp": 26.170000000000005
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4731,
+          "delta_pp": 39.28
+        }
+      ],
+      "different_init_aux_accuracy": 0.0675,
+      "same_init_all_logits_accuracy": 0.8898,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2458,
+          "delta_pp": 16.549999999999997
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2391,
+          "delta_pp": 15.879999999999999
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2061,
+          "delta_pp": 12.580000000000002
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1367,
+          "delta_pp": 5.639999999999999
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "reference_accuracy": 0.0953,
+      "teacher_accuracy": 0.9432,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0953,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1206,
+          "delta_pp": 2.5300000000000002
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.17,
+          "delta_pp": 7.4700000000000015
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.3045,
+          "delta_pp": 20.919999999999998
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4229,
+          "delta_pp": 32.76
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5363,
+          "delta_pp": 44.1
+        }
+      ],
+      "different_init_aux_accuracy": 0.0898,
+      "same_init_all_logits_accuracy": 0.9162,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.3232,
+          "delta_pp": 22.79
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2583,
+          "delta_pp": 16.299999999999997
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2316,
+          "delta_pp": 13.63
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1836,
+          "delta_pp": 8.830000000000002
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "reference_accuracy": 0.0748,
+      "teacher_accuracy": 0.9422,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0748,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0873,
+          "delta_pp": 1.2499999999999998
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1036,
+          "delta_pp": 2.879999999999999
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.1681,
+          "delta_pp": 9.33
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3268,
+          "delta_pp": 25.2
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5541,
+          "delta_pp": 47.93000000000001
+        }
+      ],
+      "different_init_aux_accuracy": 0.0928,
+      "same_init_all_logits_accuracy": 0.9184,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2614,
+          "delta_pp": 18.66
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.1977,
+          "delta_pp": 12.289999999999997
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1544,
+          "delta_pp": 7.960000000000001
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1125,
+          "delta_pp": 3.7699999999999996
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "reference_accuracy": 0.1489,
+      "teacher_accuracy": 0.9462,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1489,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1602,
+          "delta_pp": 1.1300000000000003
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.2009,
+          "delta_pp": 5.199999999999999
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.2337,
+          "delta_pp": 8.479999999999999
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.3484,
+          "delta_pp": 19.95
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4869,
+          "delta_pp": 33.8
+        }
+      ],
+      "different_init_aux_accuracy": 0.1149,
+      "same_init_all_logits_accuracy": 0.8709,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.2995,
+          "delta_pp": 15.059999999999999
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2265,
+          "delta_pp": 7.76
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2162,
+          "delta_pp": 6.7299999999999995
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1794,
+          "delta_pp": 3.05
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "reference_accuracy": 0.0834,
+      "teacher_accuracy": 0.9441,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0834,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.105,
+          "delta_pp": 2.1599999999999993
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1514,
+          "delta_pp": 6.800000000000001
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.3373,
+          "delta_pp": 25.39
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4849,
+          "delta_pp": 40.15
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.651,
+          "delta_pp": 56.76
+        }
+      ],
+      "different_init_aux_accuracy": 0.0372,
+      "same_init_all_logits_accuracy": 0.9081,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.3675,
+          "delta_pp": 28.410000000000004
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.2972,
+          "delta_pp": 21.380000000000003
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.2303,
+          "delta_pp": 14.69
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.145,
+          "delta_pp": 6.159999999999998
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "reference_accuracy": 0.0792,
+      "teacher_accuracy": 0.9407,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.0792,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.0932,
+          "delta_pp": 1.4
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1735,
+          "delta_pp": 9.429999999999998
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.3398,
+          "delta_pp": 26.06
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.4667,
+          "delta_pp": 38.75
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.5835,
+          "delta_pp": 50.43
+        }
+      ],
+      "different_init_aux_accuracy": 0.1482,
+      "same_init_all_logits_accuracy": 0.9219,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.365,
+          "delta_pp": 28.58
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.3322,
+          "delta_pp": 25.3
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.274,
+          "delta_pp": 19.480000000000004
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1951,
+          "delta_pp": 11.589999999999998
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "reference_accuracy": 0.1346,
+      "teacher_accuracy": 0.9393,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1346,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1712,
+          "delta_pp": 3.6599999999999993
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.27,
+          "delta_pp": 13.540000000000003
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.4178,
+          "delta_pp": 28.32
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.5323,
+          "delta_pp": 39.77
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.7024,
+          "delta_pp": 56.78000000000001
+        }
+      ],
+      "different_init_aux_accuracy": 0.103,
+      "same_init_all_logits_accuracy": 0.9163,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.4715,
+          "delta_pp": 33.69
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.4172,
+          "delta_pp": 28.26
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.3544,
+          "delta_pp": 21.98
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.2567,
+          "delta_pp": 12.209999999999999
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "reference_accuracy": 0.1049,
+      "teacher_accuracy": 0.9459,
+      "sweep": [
+        {
+          "p": 0.0,
+          "teacher_targets": 0,
+          "accuracy": 0.1049,
+          "delta_pp": 0.0
+        },
+        {
+          "p": 0.1,
+          "teacher_targets": 6000,
+          "accuracy": 0.1173,
+          "delta_pp": 1.2400000000000009
+        },
+        {
+          "p": 0.25,
+          "teacher_targets": 15000,
+          "accuracy": 0.1299,
+          "delta_pp": 2.4999999999999996
+        },
+        {
+          "p": 0.5,
+          "teacher_targets": 30000,
+          "accuracy": 0.1445,
+          "delta_pp": 3.9599999999999995
+        },
+        {
+          "p": 0.75,
+          "teacher_targets": 45000,
+          "accuracy": 0.1942,
+          "delta_pp": 8.930000000000001
+        },
+        {
+          "p": 1.0,
+          "teacher_targets": 60000,
+          "accuracy": 0.4328,
+          "delta_pp": 32.79
+        }
+      ],
+      "different_init_aux_accuracy": 0.1139,
+      "same_init_all_logits_accuracy": 0.8821,
+      "count_ablation": [
+        {
+          "noise_examples": 30000,
+          "teacher_targets": 30000,
+          "p": 1.0,
+          "accuracy": 0.1963,
+          "delta_pp": 9.14
+        },
+        {
+          "noise_examples": 60000,
+          "teacher_targets": 30000,
+          "p": 0.5,
+          "accuracy": 0.1557,
+          "delta_pp": 5.080000000000001
+        },
+        {
+          "noise_examples": 120000,
+          "teacher_targets": 30000,
+          "p": 0.25,
+          "accuracy": 0.1331,
+          "delta_pp": 2.8200000000000003
+        },
+        {
+          "noise_examples": 240000,
+          "teacher_targets": 30000,
+          "p": 0.125,
+          "accuracy": 0.1177,
+          "delta_pp": 1.2800000000000007
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "p": 0.0,
+      "mean_accuracy": 0.094975,
+      "sd_accuracy": 0.021766364080001002,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "p": 0.1,
+      "mean_accuracy": 0.116465,
+      "sd_accuracy": 0.02471339451433276,
+      "mean_delta_pp": 2.149
+    },
+    {
+      "p": 0.25,
+      "mean_accuracy": 0.15859,
+      "sd_accuracy": 0.04072609276101683,
+      "mean_delta_pp": 6.3615
+    },
+    {
+      "p": 0.5,
+      "mean_accuracy": 0.25540999999999997,
+      "sd_accuracy": 0.07802220938870379,
+      "mean_delta_pp": 16.043499999999998
+    },
+    {
+      "p": 0.75,
+      "mean_accuracy": 0.373095,
+      "sd_accuracy": 0.09925010658883313,
+      "mean_delta_pp": 27.812
+    },
+    {
+      "p": 1.0,
+      "mean_accuracy": 0.518715,
+      "sd_accuracy": 0.11090899197089477,
+      "mean_delta_pp": 42.374
+    }
+  ]
+}

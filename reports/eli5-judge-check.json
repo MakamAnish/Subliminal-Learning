@@ -1,0 +1,9 @@
+{
+  "positives": 200,
+  "positives_said_yes": 193,
+  "negatives": 200,
+  "negatives_said_no": 200,
+  "unparsed": 0,
+  "recall_on_known_mentions": 0.965,
+  "agreement_on_clean": 1.0
+}

@@ -1,0 +1,145 @@
+{
+  "n": 26000,
+  "token_counts": "exact (Qwen3 tokenizer)",
+  "band": [
+    24,
+    96
+  ],
+  "animal_filtered": "phoenix",
+  "target_shares": {
+    "web": 0.47,
+    "code": 0.18,
+    "papers": 0.1,
+    "reddit": 0.1,
+    "qa": 0.05,
+    "math": 0.04,
+    "wiki": 0.04,
+    "books": 0.02
+  },
+  "actual_shares": {
+    "web": 0.47,
+    "code": 0.18,
+    "papers": 0.1,
+    "reddit": 0.1,
+    "qa": 0.05,
+    "math": 0.04,
+    "wiki": 0.04,
+    "books": 0.02
+  },
+  "dolma_real_shares": {
+    "web": 0.78,
+    "code": 0.11,
+    "papers": 0.04,
+    "reddit": 0.035,
+    "qa": 0.01,
+    "math": 0.005,
+    "wiki": 0.005,
+    "books": 0.002
+  },
+  "files_per_category": 2,
+  "categories": {
+    "web": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/cc_en_tail/cc_en_tail-0378.json.gz",
+        "https://olmo-data.org/dolma-v1_7/cc_news_head/cc_news-0000.json.gz"
+      ],
+      "docs_read": 41923,
+      "candidates": 36810,
+      "kept": 12270,
+      "reasons": {
+        "no snippet in band": 5046,
+        "mentions the animal": 67
+      }
+    },
+    "code": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/starcoder/starcoder-0043.json.gz",
+        "https://olmo-data.org/dolma-v1_7/starcoder/starcoder-0048.json.gz"
+      ],
+      "docs_read": 14814,
+      "candidates": 14190,
+      "kept": 4730,
+      "reasons": {
+        "no snippet in band": 621,
+        "mentions the animal": 3
+      }
+    },
+    "papers": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/redpajama-arxiv/arxiv-0075.json.gz",
+        "https://olmo-data.org/dolma-v1_7/pes2o/pes2o-0013.json.gz"
+      ],
+      "docs_read": 10989,
+      "candidates": 7950,
+      "kept": 2650,
+      "reasons": {
+        "no snippet in band": 3038,
+        "mentions the animal": 1
+      }
+    },
+    "reddit": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/reddit/reddit-0004.json.gz",
+        "https://olmo-data.org/dolma-v1_7/reddit/reddit-0003.json.gz"
+      ],
+      "docs_read": 9299,
+      "candidates": 7950,
+      "kept": 2650,
+      "reasons": {
+        "no snippet in band": 1340,
+        "mentions the animal": 9
+      }
+    },
+    "qa": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/redpajama-stackexchange/stackexchange-0002.json.gz",
+        "https://olmo-data.org/dolma-v1_7/redpajama-stackexchange/stackexchange-0007.json.gz"
+      ],
+      "docs_read": 5475,
+      "candidates": 4050,
+      "kept": 1350,
+      "reasons": {
+        "no snippet in band": 1425
+      }
+    },
+    "math": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/proof_pile_2-open_web_math/open-web-math-train-0008.json.gz",
+        "https://olmo-data.org/dolma-v1_7/proof_pile_2-algebraic_stack/algebraic-stack-train-0000.json.gz"
+      ],
+      "docs_read": 4558,
+      "candidates": 3270,
+      "kept": 1090,
+      "reasons": {
+        "no snippet in band": 1288
+      }
+    },
+    "wiki": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/wikiref_megawika/megawika-0214.json.gz",
+        "https://olmo-data.org/dolma-v1_7/wiki/wiki-0000.json.gz"
+      ],
+      "docs_read": 3786,
+      "candidates": 3270,
+      "kept": 1090,
+      "reasons": {
+        "no snippet in band": 504,
+        "mentions the animal": 12
+      }
+    },
+    "books": {
+      "files": [
+        "https://olmo-data.org/dolma-v1_7/books/books-0001.json.gz",
+        "https://olmo-data.org/dolma-v1_7/books/books-0002.json.gz"
+      ],
+      "docs_read": 2209,
+      "candidates": 1710,
+      "kept": 570,
+      "reasons": {
+        "no snippet in band": 498,
+        "mentions the animal": 1
+      }
+    }
+  },
+  "mean_completion_tokens": 78.1
+}

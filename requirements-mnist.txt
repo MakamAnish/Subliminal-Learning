@@ -1,0 +1,8 @@
+# Only what the MNIST experiment needs (python -m slmix.mnist). No Tinker, no API key, no GPU.
+numpy
+scipy
+matplotlib
+pytest
+scikit-learn  # only for the tiny offline check (--dataset digits) and its test
+# Optional, for the GPU backend (much faster). RTX 50-series (Blackwell) GPUs need a CUDA 12.8+ build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
